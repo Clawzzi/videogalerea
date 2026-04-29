@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Disney Відеогалерея</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: white;
+    }
+
+    h1 {
+        text-align: center;
+        padding: 20px;
+        font-size: 32px;
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .card {
+        background: #ffffff;
+        color: #000;
+        border-radius: 15px;
+        width: 320px;
+        padding: 15px;
+        box-sizing: border-box;
+        border: 2px solid #ddd;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    .card h2 {
+        font-size: 22px;
+        font-weight: bold;
+        margin: 10px 0 5px;
+    }
+
+    .card p {
+        font-size: 14px;
+        color: #444;
+    }
+
+    .video-container {
+        position: relative;
+        width: 100%;
+        padding-bottom: 56.25%;
+        height: 0;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .video-container iframe {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        border: none;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🎬 Відеогалерея трейлерів Disney</h1>
+
+<div class="gallery">
+
+    <div class="card">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/7TavVZMewpY" allowfullscreen></iframe>
+        </div>
+        <h2>The Lion King (2019)</h2>
+        <p>Історія Сімби — від маленького левеняти до справжнього короля савани.</p>
+    </div>
+
+    <div class="card">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/TbQm5doF_Uc?si=jZChB5JfB15gJlPv" allowfullscreen></iframe>
+        </div>
+        <h2>Frozen</h2>
+        <p>Анна вирушає в небезпечну подорож, щоб врятувати королівство від вічної зими.</p>
+    </div>
+
+    <div class="card">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/n7f6hlKsxxo?si=8Wl2ZX8HFo8vLuAP" allowfullscreen></iframe>
+        </div>
+        <h2>Moana</h2>
+        <p>Смілива дівчина перетинає океан, щоб врятувати свій народ і знайти себе.</p>
+    </div>
+
+    <div class="card">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/2f516ZLyC6U?si=9HIXsgUCui37RdrM" allowfullscreen></iframe>
+        </div>
+        <h2>Tangled</h2>
+        <p>Рапунцель залишає вежу і вирушає у пригоду разом із загадковим злодієм.</p>
+    </div>
+
+    <div class="card">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/jWM0ct-OLsM?si=NCqHe9azXUqg8iOe" allowfullscreen></iframe>
+        </div>
+        <h2>Zootopia</h2>
+        <p>Кролиця-поліцейська і лис розкривають небезпечну змову у місті тварин.</p>
+    </div>
+
+    <div class="card">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/wmiIUN-7qhE?si=xhIkLJ_Fp2ye6GJR" allowfullscreen></iframe>
+        </div>
+        <h2>Toy Story 4</h2>
+        <p>Вуді та його друзі вирушають у нову пригоду і зустрічають нових героїв.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
